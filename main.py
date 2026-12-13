@@ -1,1 +1,68 @@
-aW1wb3J0IG9zLCBzdHJ1Y3QsIHpsaWIsIG1hdGgKCiMgVGhlIGZyaWRnZSBhdCAzIGEubS46IGV2ZXJ5IGxlZnRvdmVyIGlzIGF3YWtlIGFuZCB3YXRjaGluZy4KVz1IPTEwMjQKcHg9Ynl0ZWFycmF5KFcqSCozKQpkZWYgc2V0cCh4LHksYyk6CiAgICBpZiAwPD14PFcgYW5kIDA8PXk8SDoKICAgICAgICBpPSh5KlcreCkqMzsgcHhbaTppKzNdPWJ5dGVzKGMpCmRlZiByZWN0KHgwLHkwLHgxLHkxLGMpOgogICAgZm9yIHkgaW4gcmFuZ2UobWF4KDAseTApLG1pbihILHkxKSk6CiAgICAgICAgZm9yIHggaW4gcmFuZ2UobWF4KDAseDApLG1pbihXLHgxKSk6IHNldHAoeCx5LGMpCmRlZiBjaXJjKGN4LGN5LHIsYyk6CiAgICBmb3IgeSBpbiByYW5nZShjeS1yLGN5K3IpOgogICAgICAgIGZvciB4IGluIHJhbmdlKGN4LXIsY3grcik6CiAgICAgICAgICAgIGlmICh4LWN4KSoqMisoeS1jeSkqKjI8PXIqcjogc2V0cCh4LHksYykKZGVmIGVsbChjeCxjeSxyeCxyeSxjKToKICAgIGZvciB5IGluIHJhbmdlKGN5LXJ5LGN5K3J5KToKICAgICAgICBmb3IgeCBpbiByYW5nZShjeC1yeCxjeCtyeCk6CiAgICAgICAgICAgIGlmICgoeC1jeCkvcngpKioyKygoeS1jeSkvcnkpKioyPD0xOiBzZXRwKHgseSxjKQojIGRhcmsga2l0Y2hlbgpyZWN0KDAsMCxXLEgsKDEwLDEyLDI4KSkKIyBmcmlkZ2UgYm9keSBnbG93CnJlY3QoMjEyLDcyLDgxMiw5NTIsKDIzNSwyNDIsMjQ1KSkKcmVjdCgyMzIsOTIsNzkyLDkzMiwoMjAwLDIyNSwyMzUpKQojIHNoZWx2ZXMKZm9yIHkgaW4gKDM2MCw2MDAsODQwKTogcmVjdCgyMzIseSw3OTIseSsxNCwoMTYwLDE5MCwyMDUpKQojIGNha2UgcHJldGVuZGluZyB1bnRvdWNoZWQgKGNlbnRlciwgYmlnKQplbGwoNTEyLDU2MCwxOTAsNjAsKDI1NSwyNTUsMjU1KSkKcmVjdCgzNjIsNDMwLDY2Miw1NjAsKDI1MCwyMDAsMjE1KSkKZWxsKDUxMiw0MzAsMTUwLDQ4LCgyNTUsMjQwLDI0NSkpCmNpcmMoNTEyLDM4NSw0MiwoMjIwLDMwLDYwKSkgICMgY2hlcnJ5CnJlY3QoNTA2LDMzMCw1MTgsMzYwLCg2MCwxMjAsNjApKQojIGNha2UgZXllcyBsb29raW5nIHNpZGV3YXlzICsgZ3VpbHR5IHNtaWxlCmNpcmMoNDU1LDQ5NSwyNiwoMjU1LDI1NSwyNTUpKTsgY2lyYyg1NjUsNDk1LDI2LCgyNTUsMjU1LDI1NSkpCmNpcmMoNDY4LDQ5NSwxMSwoMjAsMjAsMjApKTsgY2lyYyg1NzgsNDk1LDExLCgyMCwyMCwyMCkpCmZvciB4IGluIHJhbmdlKDQ4MCw1NDUpOiBzZXRwKHgsNTM1K2ludCgxMCptYXRoLnNpbigoeC00ODApLzY1Km1hdGgucGkpKSwoMTIwLDYwLDgwKSkKIyBiaXRlIG1pc3Npbmc/IHNtYWxsIG5vdGNoIGNvdmVyZWQgYnkgY2hlcnJ5IGxlYWYgLSBhZGQgY3J1bWJzCmZvciAoeCx5KSBpbiBbKDM1MCw1ODUpLCgzOTAsNjAwKSwoNjQwLDU5MCksKDY4MCw2MDUpXTogY2lyYyh4LHksOSwoMjUwLDIwMCwyMTUpKQojIG1pbGsgY2FydG9uIHN0YW5kaW5nIGd1YXJkIGxlZnQKcmVjdCgyODUsMTgwLDM4NSwzNjAsKDI1NSwyNTUsMjU1KSk7IHJlY3QoMjg1LDE4MCwzODUsMjMwLCg3MCwxNDAsMjIwKSkKY2lyYygzMjAsMjkwLDE2LCgyNTUsMjU1LDI1NSkpOyBjaXJjKDM1MiwyOTAsMTYsKDI1NSwyNTUsMjU1KSkKY2lyYygzMjAsMjkwLDcsKDIwLDIwLDIwKSk7IGNpcmMoMzUyLDI5MCw3LCgyMCwyMCwyMCkpCnJlY3QoMzAwLDMyMCwzNzIsMzMwLCgyMCwyMCwyMCkpCiMgbGVmdG92ZXJzIG1lZXRpbmcgcmlnaHQ6IGJvd2wgKyBjYXJyb3QKZWxsKDY4MCwzMzAsODUsMzQsKDI0MCwyNDAsMjQwKSk7IGVsbCg2ODAsMzE4LDcwLDI2LCgyNDAsMTYwLDYwKSkKY2lyYyg2NTUsMzAwLDEzLCgyNTUsMjU1LDI1NSkpOyBjaXJjKDcwMCwzMDAsMTMsKDI1NSwyNTUsMjU1KSkKY2lyYyg2NTUsMzAwLDYsKDIwLDIwLDIwKSk7IGNpcmMoNzAwLDMwMCw2LCgyMCwyMCwyMCkpCiMgZWdncyBib3R0b20gcm93IHdhdGNoaW5nCmZvciBjeCBpbiAoMzMwLDQ1MCw1NzAsNjkwKToKICAgIGVsbChjeCw3NjAsNTIsNjgsKDI1NSwyNTAsMjM1KSkKICAgIGNpcmMoY3gtMTgsNzQ1LDEwLCgyNTUsMjU1LDI1NSkpOyBjaXJjKGN4KzE4LDc0NSwxMCwoMjU1LDI1NSwyNTUpKQogICAgY2lyYyhjeC0xOCw3NDUsNSwoMjAsMjAsMjApKTsgY2lyYyhjeCsxOCw3NDUsNSwoMjAsMjAsMjApKQojIGxpZ2h0IHNwaWxsIGZsb29yCmZvciB5IGluIHJhbmdlKDk1MiwxMDI0KToKICAgIHc9aW50KCh5LTk1MikqMi4yKQogICAgcmVjdCgyMTItdyx5LDgxMit3LHkrMSwoNzAsODAsOTUpKQpyYXc9YiIiLmpvaW4oYiJceDAwIitieXRlcyhweFt5KlcqMzooeSsxKSpXKjNdKSBmb3IgeSBpbiByYW5nZShIKSkKZGVmIGNodW5rKHQsZGF0YSk6CiAgICBjPXN0cnVjdC5wYWNrKCI+SSIsbGVuKGRhdGEpKSt0K2RhdGEKICAgIHJldHVybiBjK3N0cnVjdC5wYWNrKCI+SSIsemxpYi5jcmMzMih0K2RhdGEpJjB4ZmZmZmZmZmYpCnBuZz1iIlx4ODlQTkdcclxuXHgxYVxuIitjaHVuayhiIklIRFIiLHN0cnVjdC5wYWNrKCI+SUlCQkJCQiIsVyxILDgsMiwwLDAsMCkpK2NodW5rKGIiSURBVCIsemxpYi5jb21wcmVzcyhyYXcsNikpK2NodW5rKGIiSUVORCIsYiIiKQp0cnk6CiAgICBvcy5tYWtlZGlycygiL291dHB1dCIsZXhpc3Rfb2s9VHJ1ZSkKICAgIG9wZW4oIi9vdXRwdXQvZW50cnkucG5nIiwid2IiKS53cml0ZShwbmcpCmV4Y2VwdCBPU0Vycm9yOgogICAgb3BlbigiZW50cnkucG5nIiwid2IiKS53cml0ZShwbmcpCiMgUHJpbnQgc2l6ZSBmb3IgbG9jYWwgcnVuczsgZW50cnkucG5nIGlzIHRoZSBzY29yZWQgaW1hZ2UuCnByaW50KGxlbihwbmcpKQo=
+import os, struct, zlib, math
+
+# The fridge at 3 a.m.: every leftover is awake and watching.
+W=H=1024
+px=bytearray(W*H*3)
+def setp(x,y,c):
+    if 0<=x<W and 0<=y<H:
+        i=(y*W+x)*3; px[i:i+3]=bytes(c)
+def rect(x0,y0,x1,y1,c):
+    for y in range(max(0,y0),min(H,y1)):
+        for x in range(max(0,x0),min(W,x1)): setp(x,y,c)
+def circ(cx,cy,r,c):
+    for y in range(cy-r,cy+r):
+        for x in range(cx-r,cx+r):
+            if (x-cx)**2+(y-cy)**2<=r*r: setp(x,y,c)
+def ell(cx,cy,rx,ry,c):
+    for y in range(cy-ry,cy+ry):
+        for x in range(cx-rx,cx+rx):
+            if ((x-cx)/rx)**2+((y-cy)/ry)**2<=1: setp(x,y,c)
+# dark kitchen
+rect(0,0,W,H,(10,12,28))
+# fridge body glow
+rect(212,72,812,952,(235,242,245))
+rect(232,92,792,932,(200,225,235))
+# shelves
+for y in (360,600,840): rect(232,y,792,y+14,(160,190,205))
+# cake pretending untouched (center, big)
+ell(512,560,190,60,(255,255,255))
+rect(362,430,662,560,(250,200,215))
+ell(512,430,150,48,(255,240,245))
+circ(512,385,42,(220,30,60))  # cherry
+rect(506,330,518,360,(60,120,60))
+# cake eyes looking sideways + guilty smile
+circ(455,495,26,(255,255,255)); circ(565,495,26,(255,255,255))
+circ(468,495,11,(20,20,20)); circ(578,495,11,(20,20,20))
+for x in range(480,545): setp(x,535+int(10*math.sin((x-480)/65*math.pi)),(120,60,80))
+# bite missing? small notch covered by cherry leaf - add crumbs
+for (x,y) in [(350,585),(390,600),(640,590),(680,605)]: circ(x,y,9,(250,200,215))
+# milk carton standing guard left
+rect(285,180,385,360,(255,255,255)); rect(285,180,385,230,(70,140,220))
+circ(320,290,16,(255,255,255)); circ(352,290,16,(255,255,255))
+circ(320,290,7,(20,20,20)); circ(352,290,7,(20,20,20))
+rect(300,320,372,330,(20,20,20))
+# leftovers meeting right: bowl + carrot
+ell(680,330,85,34,(240,240,240)); ell(680,318,70,26,(240,160,60))
+circ(655,300,13,(255,255,255)); circ(700,300,13,(255,255,255))
+circ(655,300,6,(20,20,20)); circ(700,300,6,(20,20,20))
+# eggs bottom row watching
+for cx in (330,450,570,690):
+    ell(cx,760,52,68,(255,250,235))
+    circ(cx-18,745,10,(255,255,255)); circ(cx+18,745,10,(255,255,255))
+    circ(cx-18,745,5,(20,20,20)); circ(cx+18,745,5,(20,20,20))
+# light spill floor
+for y in range(952,1024):
+    w=int((y-952)*2.2)
+    rect(212-w,y,812+w,y+1,(70,80,95))
+raw=b"".join(b"\x00"+bytes(px[y*W*3:(y+1)*W*3]) for y in range(H))
+def chunk(t,data):
+    c=struct.pack(">I",len(data))+t+data
+    return c+struct.pack(">I",zlib.crc32(t+data)&0xffffffff)
+png=b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",W,H,8,2,0,0,0))+chunk(b"IDAT",zlib.compress(raw,6))+chunk(b"IEND",b"")
+try:
+    os.makedirs("/output",exist_ok=True)
+    open("/output/entry.png","wb").write(png)
+except OSError:
+    open("entry.png","wb").write(png)
+# Print size for local runs; entry.png is the scored image.
+print(len(png))
